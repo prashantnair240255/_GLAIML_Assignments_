@@ -41,7 +41,7 @@ def main():
         if col in df.columns:
             print(f"{col} column has {df[df[col] <= 0].shape[0]} negative or zero values.", end="\n\n")
 
-    print(f"{"ProdTaken"}: {df["ProdTaken"].unique()}", end="\n\n")
+    print(f"{df['ProdTaken'].name}: {df['ProdTaken'].unique()}", end="\n\n")
 
     print("Data loaded and columns verified successfully.")
 
